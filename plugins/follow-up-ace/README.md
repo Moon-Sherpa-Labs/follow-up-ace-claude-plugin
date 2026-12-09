@@ -15,15 +15,15 @@ Guide with every option: https://followupace.com/install/claude-plugin/
 **Claude Code**
 
 ```
-/plugin marketplace add https://followupace.com/claude-plugin/marketplace.json
-/plugin install ace@follow-up-ace
+/plugin marketplace add Moon-Sherpa-Labs/follow-up-ace-claude-plugin
+/plugin install follow-up-ace@follow-up-ace
 ```
 
 **Claude desktop app or claude.ai (Cowork and chat)**
 
 Download https://followupace.com/downloads/follow-up-ace-claude-plugin.zip, then open Customize → Plugins → Add → Upload plugin and choose the file.
 
-**After installing**, connect the Follow Up Ace connector the plugin adds (in Claude Code run `/mcp`; in the desktop app and claude.ai use the plugin's Connectors tab). Sign in with the email on your Ace Pro seat and the 6-digit code sent to that inbox. Then run `/ace:setup`.
+**After installing**, connect the Follow Up Ace connector the plugin adds (in Claude Code run `/mcp`; in the desktop app and claude.ai use the plugin's Connectors tab). Sign in with the email on your Ace Pro seat and the 6-digit code sent to that inbox. Then run `/follow-up-ace:setup`.
 
 If you already added Follow Up Ace as a custom connector, you can keep it or remove it. You only need one.
 
@@ -31,16 +31,16 @@ If you already added Follow Up Ace as a custom connector, you can keep it or rem
 
 | Command | What it does |
 | --- | --- |
-| `/ace:today` | Your start-of-day plan: who to call first and why, alerts, calendar, deals to watch |
-| `/ace:prep <contact>` | A one-screen brief before a call or meeting |
-| `/ace:pipeline` | Every active deal graded, with the move for the ones that need it |
-| `/ace:new-leads` | New leads ranked by how long they have waited, with a ready first message |
-| `/ace:draft <contact> <purpose>` | A text, email or call script from the record, checked, and sent only on your yes |
-| `/ace:check <text>` | Fair Housing and compliance check with a clean rewrite |
-| `/ace:closings` | Contract-to-close: deadlines, overdue items, who is waiting on whom |
-| `/ace:sellers` | Likely sellers in your sphere, or one contact or address |
-| `/ace:team` | Team-lead review: production, response time, risk, lead sources |
-| `/ace:setup` | Check the connection and get the exact next step if something is missing |
+| `/follow-up-ace:today` | Your start-of-day plan: who to call first and why, alerts, calendar, deals to watch |
+| `/follow-up-ace:prep <contact>` | A one-screen brief before a call or meeting |
+| `/follow-up-ace:pipeline` | Every active deal graded, with the move for the ones that need it |
+| `/follow-up-ace:new-leads` | New leads ranked by how long they have waited, with a ready first message |
+| `/follow-up-ace:draft <contact> <purpose>` | A text, email or call script from the record, checked, and sent only on your yes |
+| `/follow-up-ace:check <text>` | Fair Housing and compliance check with a clean rewrite |
+| `/follow-up-ace:closings` | Contract-to-close: deadlines, overdue items, who is waiting on whom |
+| `/follow-up-ace:sellers` | Likely sellers in your sphere, or one contact or address |
+| `/follow-up-ace:team` | Team-lead review: production, response time, risk, lead sources |
+| `/follow-up-ace:setup` | Check the connection and get the exact next step if something is missing |
 
 ## Skills
 

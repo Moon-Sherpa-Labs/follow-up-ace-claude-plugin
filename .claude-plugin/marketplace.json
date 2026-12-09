@@ -7,8 +7,8 @@
   },
   "plugins": [
     {
-      "name": "ace",
-      "source": "./plugins/ace",
+      "name": "follow-up-ace",
+      "source": "./plugins/follow-up-ace",
       "description": "Work your Follow Up Boss book from Claude: morning briefing, call prep, pipeline and transaction reviews, new-lead response, compliant drafts you approve before anything sends, and team-lead reviews. Needs an Ace Pro seat."
     }
   ]

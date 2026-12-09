@@ -2,13 +2,13 @@
 
 A Claude plugin marketplace with one plugin, **`ace`**: work your Follow Up Boss book from Claude, with a morning briefing, call prep, pipeline and transaction reviews, new-lead response, compliant drafts you approve before anything sends, and team-lead reviews.
 
-- Plugin and what it does: [`plugins/ace/README.md`](plugins/ace/README.md)
+- Plugin and what it does: [`plugins/follow-up-ace/README.md`](plugins/follow-up-ace/README.md)
 - Install guide: https://followupace.com/install/claude-plugin/
 - Support: https://followupace.com/support/
 
 ```
 /plugin marketplace add Moon-Sherpa-Labs/follow-up-ace-claude-plugin
-/plugin install ace@follow-up-ace
+/plugin install follow-up-ace@follow-up-ace
 ```
 
 ## Data it sends

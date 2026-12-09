@@ -18,6 +18,6 @@ Check my Follow Up Ace connection.
 
 3. If step 1 worked:
    - Check whether the official Follow Up Boss connector is also active alongside Ace in this Claude session (Co-Pilot setup). If it is, confirm that both connectors are ready: Ace provides intelligence, Living Context Vault recall, Fair Housing compliance checks (`scan_message_for_compliance`), and single-call Co-Pilot workflows (`ace_morning_blitz_for_fub`, `ace_prepare_outreach_for_fub`, `ace_prepare_call_for_fub`, `ace_debrief_call_for_fub`, `ace_read_contact_gmail_thread`), while Follow Up Boss's connector provides native message and call-logging review cards so the agent always reviews and clicks Send there. If only Ace is connected, note that everything in Ace works on its own and pairing the official Follow Up Boss connector adds native text and call review cards.
-   - Tell me what I can ask for next: /ace:today, /ace:prep, /ace:pipeline, /ace:new-leads, /ace:draft, /ace:check, /ace:closings, /ace:sellers and /ace:team.
+   - Tell me what I can ask for next: /follow-up-ace:today, /follow-up-ace:prep, /follow-up-ace:pipeline, /follow-up-ace:new-leads, /follow-up-ace:draft, /follow-up-ace:check, /follow-up-ace:closings, /follow-up-ace:sellers and /follow-up-ace:team.
 
 Setup guide: https://followupace.com/install/claude-plugin/
