@@ -1,0 +1,27 @@
+{
+  "name": "ace",
+  "displayName": "Follow Up Ace",
+  "version": "1.2.1",
+  "description": "Work your Follow Up Boss book from Claude: morning briefing, call prep, pipeline and transaction reviews, new-lead response, compliant drafts you approve before anything sends, and team-lead reviews. Needs an Ace Pro seat.",
+  "author": {
+    "name": "Follow Up Ace",
+    "url": "https://followupace.com"
+  },
+  "homepage": "https://followupace.com/install/claude-plugin/",
+  "documentationUrl": "https://followupace.com/install/claude-plugin/",
+  "supportUrl": "https://followupace.com/support/",
+  "privacyPolicyUrl": "https://followupace.com/privacy",
+  "termsOfServiceUrl": "https://followupace.com/terms",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "real-estate",
+    "crm",
+    "follow-up-boss",
+    "follow-up-ace",
+    "sales",
+    "lead-follow-up",
+    "pipeline",
+    "fair-housing"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "follow-up-ace",
+  "description": "Follow Up Ace for Claude: your Follow Up Boss CRM, worked the way a top real-estate agent works it.",
+  "owner": {
+    "name": "Follow Up Ace",
+    "url": "https://followupace.com"
+  },
+  "plugins": [
+    {
+      "name": "ace",
+      "source": "./plugins/ace",
+      "description": "Work your Follow Up Boss book from Claude: morning briefing, call prep, pipeline and transaction reviews, new-lead response, compliant drafts you approve before anything sends, and team-lead reviews. Needs an Ace Pro seat."
+    }
+  ]
+}
