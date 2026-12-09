@@ -39,7 +39,6 @@ If you already added Follow Up Ace as a custom connector, you can keep it or rem
 | `/follow-up-ace:check <text>` | Fair Housing and compliance check with a clean rewrite |
 | `/follow-up-ace:closings` | Contract-to-close: deadlines, overdue items, who is waiting on whom |
 | `/follow-up-ace:sellers` | Likely sellers in your sphere, or one contact or address |
-| `/follow-up-ace:team` | Team-lead review: production, response time, risk, lead sources |
 | `/follow-up-ace:setup` | Check the connection and get the exact next step if something is missing |
 
 ## Skills
@@ -56,7 +55,6 @@ Claude picks these up on its own when your request fits.
 | `compliance-check` | "Is this okay to send?" |
 | `seller-opportunities` | "Who in my database might sell?" |
 | `transactions` | "What's due on my closings?" |
-| `team-lead-review` | "How is my team doing?" |
 | `capture-and-sphere` | "Who signed in at my open house?" |
 
 ## How it behaves

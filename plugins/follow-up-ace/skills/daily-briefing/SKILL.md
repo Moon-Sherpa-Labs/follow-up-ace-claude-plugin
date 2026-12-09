@@ -47,7 +47,7 @@ The job: in under a minute of reading, the agent knows the three to five things 
 
 ## Team leads
 
-If the user asks about the whole team rather than their own day, use the team-lead-review skill. `ace_engine_brief` is a team-lead tool and needs Ace Trove.
+If the user is a team lead asking about the whole team, `ace_engine_brief` gives the account-wide ranked action list (team-lead tool, needs Ace Trove). Report team totals; do not rank or score individual agents.
 
 ## Do not
 

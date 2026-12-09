@@ -1,6 +1,6 @@
 # Follow Up Ace plugin for Claude
 
-A Claude plugin marketplace with one plugin, **`ace`**: work your Follow Up Boss book from Claude, with a morning briefing, call prep, pipeline and transaction reviews, new-lead response, compliant drafts you approve before anything sends, and team-lead reviews.
+A Claude plugin marketplace with one plugin, **`follow-up-ace`**: work your Follow Up Boss book from Claude, with a morning briefing, call prep, pipeline and transaction reviews, new-lead response and compliant drafts you approve before anything sends.
 
 - Plugin and what it does: [`plugins/follow-up-ace/README.md`](plugins/follow-up-ace/README.md)
 - Install guide: https://followupace.com/install/claude-plugin/

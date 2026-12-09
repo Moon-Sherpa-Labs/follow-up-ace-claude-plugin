@@ -1,8 +1,8 @@
 {
   "name": "follow-up-ace",
   "displayName": "Follow Up Ace",
-  "version": "1.3.0",
-  "description": "Work your Follow Up Boss book from Claude: morning briefing, call prep, pipeline and transaction reviews, new-lead response, compliant drafts you approve before anything sends, and team-lead reviews. Needs an Ace Pro seat.",
+  "version": "1.3.1",
+  "description": "Work your Follow Up Boss book from Claude: morning briefing, call prep, pipeline and transaction reviews, new-lead response and compliant drafts you approve before anything sends. Needs an Ace Pro seat.",
   "author": {
     "name": "Follow Up Ace",
     "url": "https://followupace.com"
